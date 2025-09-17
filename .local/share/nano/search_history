@@ -1,0 +1,10 @@
+
+
+chmod +x Test.sh
+chmod +x filemk.sh
+chmod +x mysql_backup.sh
+chmod +x backup.sh
+chmod +x backups.sh
+chmod +x /root/Linux_Lab/Scripts/backups.sh
+chmod +x /root/Linux_Lab/SCripts/backups.sh
+

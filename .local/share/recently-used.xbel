@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///root/Linux_Lab/gparted_details.htm" added="2025-09-14T15:20:44.096871Z" modified="2025-09-14T15:20:44.096888Z" visited="2025-09-14T15:20:44.096874Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/html"/>
+        <bookmark:applications>
+          <bookmark:application name="gpartedbin" exec="&apos;gpartedbin %u&apos;" modified="2025-09-14T15:20:44.096880Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>
